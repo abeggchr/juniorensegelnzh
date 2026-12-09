@@ -51,18 +51,25 @@
         <div class="row">
 
             <div class="col-md-12">
-                <img src="assets/matrix.jpg" usemap="#image-maps-2015-06-01-125403"/>
-               <!-- <img id="Image-Maps-Com-image-maps-2015-06-01-125403" src="http://www.image-maps.com/m/private/0/tvcv6veno99dd1urpql9edi9j7_matrix.jpg" border="0" width="720" height="540" orgWidth="720" orgHeight="540"  alt="" /> -->
-                <map name="image-maps-2015-06-01-125403" id="ImageMapsCom-image-maps-2015-06-01-125403">
-                    <area title="ILCA (Laser)" href="#laser" shape="rect" coords="163,126,323,247" style="outline:none;" target="_self"     />
-                    <area title="Yacht" href="#yacht" shape="rect" coords="163,253,323,371" style="outline:none;" target="_self"     />
-                    <area title="Optimist" href="#optimist" shape="rect" coords="164,389,682,507" style="outline:none;" target="_self"     />
-                    <area title="ILCA (Laser)" href="#laser" shape="rect" coords="341,127,686,184" style="outline:none;" target="_self"     />
-                    <area title="29er" href="#29" shape="rect" coords="340,192,685,249" style="outline:none;" target="_self"     />
-                    <area title="420" href="#420" shape="rect" coords="340,254,685,311" style="outline:none;" target="_self"     />
-                    <area title="yacht" href="#yacht" shape="rect" coords="339,317,684,374" style="outline:none;" target="_self"     />
-                    <!--<area shape="rect" coords="718,538,720,540" alt="Image Map" style="outline:none;" title="Image Map" href="http://www.image-maps.com/index.php?aff=mapped_users_0" /> -->
-                </map>
+                <div class="boat-matrix" role="table" aria-label="Bootsklassen nach Alter/Gewicht und Niveau">
+                    <div class="bm-axis-y">Alter / Gewicht</div>
+                    <div class="bm-axis-x">Niveau</div>
+                    <div class="bm-head bm-c1">Einsteiger</div>
+                    <div class="bm-head bm-c2">Fortgeschrittene</div>
+                    <div class="bm-head bm-c3">Wettkampf / Regatta</div>
+                    <div class="bm-age bm-age-big">14–20 Jahre /<br/>&gt; 50 kg</div>
+                    <div class="bm-age bm-age-small">8–14 Jahre /<br/>&lt; 50 kg</div>
+
+                    <a class="bm-box bm-ilca" href="#laser" style="grid-column:3;grid-row:3/5">ILCA<small>(1 Person pro Boot)</small></a>
+                    <a class="bm-box bm-yacht" href="#yacht" style="grid-column:3;grid-row:5/7">Yacht<small>(4+ Personen pro Boot)</small></a>
+                    <a class="bm-box bm-ilca" href="#laser" style="grid-column:4/6;grid-row:3">ILCA<small>(1 Person pro Boot)</small></a>
+                    <a class="bm-box bm-29er" href="#29" style="grid-column:4/6;grid-row:4">29er<small>(2 Personen pro Boot)</small></a>
+                    <a class="bm-box bm-420" href="#420" style="grid-column:4/6;grid-row:5">420<small>(2 Personen pro Boot)</small></a>
+                    <a class="bm-box bm-yacht" href="#yacht" style="grid-column:4/6;grid-row:6">Yacht<small>(4+ Personen pro Boot)</small></a>
+                    <a class="bm-box bm-opti" href="#optimist" style="grid-column:3;grid-row:7">Optimist<small>Training</small></a>
+                    <a class="bm-box bm-kurs" href="#optimist" style="grid-column:3;grid-row:8">Optimist<small>Kurs</small></a>
+                    <a class="bm-box bm-opti" href="#optimist" style="grid-column:4/6;grid-row:7/9">Optimist<small>Training</small></a>
+                </div>
             </div>
 
 
@@ -201,7 +208,7 @@
                 </tr>
                 <tr>
                     <th>Segelfläche</th>
-                    <td><span id="laser-flaeche">4.7 / 5.7 / 7  m<sup>2</sup></span></td>
+                    <td><span id="laser-flaeche">4.7 / 5.7 / 7.06 m<sup>2</sup></span></td>
                 </tr>
                 <tr>
                     <th>Länge</th>
@@ -245,19 +252,19 @@
                 <div class="modal-content">
                     <div class="modal-header">
                         <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
-                        <h4 class="modal-title" id="laserModalLabel">Laser</h4>
+                        <h4 class="modal-title" id="laserModalLabel">ILCA (Laser)</h4>
                     </div>
                     <div class="modal-body">
                         <p id="laser-boat">
-                            Der Laser ist 4.23m lang und eine strikte Einheitsklasse.
+                            Der ILCA (früher Laser) ist 4.23 m lang und eine strikte Einheitsklasse.
                             Dadurch ist die Leistung des Seglers entscheidend für den Erfolg.
-                            Der Laser existiert in drei Klassen, die sich nur in der Segelgrösse unterscheiden und nur das Mastunterteil und Segel gewechselt werden muss.
-                            Leichte, junge Segler/innen starten nach dem Opti auf dem 4.7. Das Radialsegel ist mit 5.7m<sup>2</sup> für Jugendliche Segler das Juniorenboot.
-                            Die Frauen bleiben auf dem Radial, die Männer wechseln später auf den Laser Standard (7.06m<sup>2</sup>).
-                            Seit 1996 ist der Laser Standard für die Männer olympisch und der Laser Radial seit 2008 für die Frauen.
+                            Der ILCA existiert in drei Klassen, die sich nur in der Segelgrösse unterscheiden und nur das Mastunterteil und Segel gewechselt werden muss.
+                            Leichte, junge Segler/innen starten nach dem Opti auf dem ILCA 4 (4.7 m<sup>2</sup>). Der ILCA 6 (5.7 m<sup>2</sup>, früher Radial) ist für jugendliche Segler/innen das Juniorenboot.
+                            Die Frauen bleiben auf dem ILCA 6, die Männer wechseln später auf den ILCA 7 (7.06 m<sup>2</sup>, früher Standard).
+                            Der ILCA 7 ist seit 1996 für die Männer olympisch, der ILCA 6 seit 2008 für die Frauen.
                         </p>
                         <p>
-                            <a href="http://www.swiss-laser.org">zur Klassenvereinigung</a>
+                            <a href="https://www.swissilca.ch/de/swiss-ilca-de/">zur Klassenvereinigung</a>
                         </p>
                     </div>
                     <div class="modal-footer">
