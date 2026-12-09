@@ -63,3 +63,40 @@ button.btn {
  div#js-club-intro {
      font-size: 21px;
  }
+/* Bootsklassen-Matrix (ersetzt matrix.jpg) */
+.boat-matrix {
+    display: grid;
+    grid-template-columns: 2.2em 5.5em 1fr 1fr 1fr;
+    grid-template-rows: auto auto repeat(6, minmax(3.6em, auto));
+    gap: 6px;
+    max-width: 720px;
+    margin: 10px 0 20px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.bm-axis-x { grid-column: 3 / 6; grid-row: 1; text-align: center; font-size: 22px; padding-bottom: 6px; border-left: 2px solid #000; }
+.bm-axis-y { grid-column: 1; grid-row: 3 / 9; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 22px; border-left: 2px solid #000; }
+.bm-head { grid-row: 2; text-align: center; font-size: 14px; padding: 6px 0; border-bottom: 2px solid #000; }
+.bm-c1 { grid-column: 3; } .bm-c2 { grid-column: 4; } .bm-c3 { grid-column: 5; }
+.bm-c2, .bm-c3 { border-left: 1px dotted #999; }
+.bm-age { grid-column: 2; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 14px; border-right: 2px solid #000; }
+.bm-age-big { grid-row: 3 / 7; border-bottom: 1px dotted #999; }
+.bm-age-small { grid-row: 7 / 9; }
+.bm-box {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border-radius: 10px; border: 1px solid; color: #555; font-size: 26px; font-weight: 300; line-height: 1.1;
+    text-align: center; padding: 4px; box-shadow: 0 1px 2px rgba(0,0,0,.25);
+}
+.bm-box small { font-size: 11px; color: #222; margin-top: 2px; }
+.bm-box:hover, .bm-box:focus { text-decoration: none; color: #222; filter: brightness(0.95); }
+.bm-ilca  { background: linear-gradient(#e6dcf2, #c9b5e2); border-color: #9d84c2; }
+.bm-29er, .bm-420 { background: linear-gradient(#dfe9f8, #b5cdf0); border-color: #7fa3d6; }
+.bm-yacht { background: linear-gradient(#f1fadf, #d6efab); border-color: #a5cc6e; }
+.bm-opti  { background: linear-gradient(#fbdcdc, #f3a9a9); border-color: #d97b7b; }
+.bm-kurs  { background: linear-gradient(#fde4cc, #f7bc85); border-color: #e3974f; }
+@media (max-width: 600px) {
+    .boat-matrix { grid-template-columns: 1.6em 3.6em 1fr 1fr 1fr; gap: 4px; }
+    .bm-axis-x, .bm-axis-y { font-size: 16px; }
+    .bm-head, .bm-age { font-size: 11px; }
+    .bm-box { font-size: 17px; border-radius: 7px; }
+    .bm-box small { font-size: 9px; }
+}
