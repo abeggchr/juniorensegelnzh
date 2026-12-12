@@ -481,28 +481,32 @@ T['datenschutz'] = meta(
     ('<p>Wir setzen keine Cookies und keine Analyse- oder Tracking-Dienste ein. Unser Hosting-Anbieter Netlify (USA) speichert beim Aufruf technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit sowie die aufgerufene Seite, um die Website auszuliefern und abzusichern.</p>',
      '<p>We do not use cookies or any analytics or tracking services. When you visit the website, our hosting provider Netlify (USA) stores technically necessary data such as your IP address, the date and time and the page requested, in order to deliver and secure the website.</p>'),
     ('<h3>3. Karte</h3>', '<h3>3. Map</h3>'),
-    ('<p>Die Karte auf der Seite «Clubs» lädt Kartendaten von OpenStreetMap und die Software Leaflet von unpkg.com. Dabei wird Ihre IP-Adresse an diese Anbieter übermittelt.</p>',
-     '<p>The map on the "Clubs" page loads map data from OpenStreetMap and the Leaflet software from unpkg.com. In doing so, your IP address is transmitted to these providers.</p>'),
+    ('<p>Die Karte auf der Seite «Clubs» lädt Kartenbilder vom Kartenserver der OpenStreetMap Foundation (Grossbritannien). Dabei wird Ihre IP-Adresse an diesen Anbieter übermittelt. Die Kartensoftware Leaflet liegt auf unserem eigenen Server.</p>',
+     '<p>The map on the "Clubs" page loads map images from the tile server of the OpenStreetMap Foundation (United Kingdom). In doing so, your IP address is transmitted to this provider. The Leaflet map software is hosted on our own server.</p>'),
     ('<h3>4. Anmeldung</h3>', '<h3>4. Sign-up</h3>'),
-    ('''<p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA). Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Geburtsdatum, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien) sowie die AHV-Nummer.
-        Wir verwenden diese Daten ausschliesslich, um das Training, die Clubmitgliedschaft und die Sicherheit auf dem Wasser zu organisieren.</p>''',
-     '''<p>For signing up for training we use a form provided by Jotform (USA). We process information about the sailor and their parents or emergency contacts, including contact details, date of birth, basic and health information (weight, height, allergies) and the AHV number (Swiss social security number).
-        We use this data exclusively to organise training, club membership and safety on the water.</p>'''),
+    ('''<p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA). Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Adresse, Geburtsdatum, Geschlecht, Segelerfahrung, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien, Schwimmfähigkeit) sowie die AHV-Nummer.
+        Wir verwenden diese Daten ausschliesslich, um das Training, die Clubmitgliedschaft und die Sicherheit auf dem Wasser zu organisieren.
+        Das Formular und ein zugehöriges Skript werden direkt von Jotform geladen; dabei gilt auch die Datenschutzerklärung von Jotform, und Jotform kann eigene Cookies setzen.</p>''',
+     '''<p>For signing up for training we use a form provided by Jotform (USA). We process information about the sailor and their parents or emergency contacts, including contact details, address, date of birth, gender, sailing experience, basic and health information (weight, height, allergies, swimming ability) and the AHV number (Swiss social security number).
+        We use this data exclusively to organise training, club membership and safety on the water.
+        The form and an associated script are loaded directly from Jotform; Jotform's own privacy policy also applies, and Jotform may set its own cookies.</p>'''),
     ('<h3>5. Kontaktformular</h3>', '<h3>5. Contact form</h3>'),
     ('''<p>Wenn Sie uns über das Kontaktformular schreiben, bearbeiten wir Ihren Namen, Ihre E-Mail-Adresse, das gewählte Thema, optional das Alter des Kindes und Ihre Nachricht, um Ihre Anfrage zu beantworten.
         Das Formular wird über das Webhosting des Segel-Club Enge beim Schweizer Anbieter Green.ch AG verarbeitet und per E-Mail an die zuständige Person der Clubs weitergeleitet. Die Nachricht wird auf dem Server nicht gespeichert.
-        Zum Schutz vor Missbrauch speichern wir die IP-Adresse höchstens eine Stunde lang und nur in verschlüsselter (gehashter) Form.</p>''',
+        Zum Schutz vor Missbrauch speichern wir statt der IP-Adresse nur einen nicht umkehrbaren Prüfwert (Hash mit geheimem Schlüssel); Einträge, die älter als eine Stunde sind, werden beim nächsten Aufruf gelöscht.
+        Ist der Versand über den Server nicht verfügbar, öffnet das Formular stattdessen Ihr E-Mail-Programm mit der vorbereiteten Nachricht; diese geht dann über Ihren eigenen E-Mail-Anbieter an uns.</p>''',
      '''<p>If you write to us using the contact form, we process your name, your email address, the topic chosen, optionally the child's age and your message in order to answer your enquiry.
         The form is processed via the web hosting of Segel-Club Enge at the Swiss provider Green.ch AG and forwarded by email to the person in charge at the clubs. The message is not stored on the server.
-        To prevent abuse, we store the IP address for no more than one hour and only in encrypted (hashed) form.</p>'''),
+        To prevent abuse, we do not store the IP address itself but only a non-reversible check value (hash with a secret key); entries older than one hour are deleted on the next request.
+        If sending via the server is not available, the form opens your email program with the prepared message instead; it then reaches us via your own email provider.</p>'''),
     ('<h3>6. Weitergabe</h3>', '<h3>6. Disclosure</h3>'),
     ('''<p>Die Daten erhalten nur die Juniorenverantwortlichen und Trainer:innen der drei Clubs. Für die Kursdurchführung über Jugend+Sport erfassen wir Name, Geburtsdatum und AHV-Nummer in der Nationalen Datenbank Sport (NDS) des Bundesamts für Sport (BASPO). Dafür ist die AHV-Nummer zwingend.
         Mit Ihrer Einwilligung geben wir die nötigen Daten zudem an die REGA (REGA4you) weiter. Wir verkaufen keine Daten.</p>''',
      '''<p>Only the junior coordinators and coaches of the three clubs receive the data. To run courses under Jugend+Sport, we record name, date of birth and AHV number in the National Sports Database (NDS) of the Federal Office of Sport (FOSPO/BASPO). The AHV number is mandatory for this.
         With your consent, we also pass the necessary data on to REGA (REGA4you). We do not sell any data.</p>'''),
     ('<h3>7. Ausland</h3>', '<h3>7. Transfers abroad</h3>'),
-    ('<p>Jotform und Netlify können Daten in den USA bearbeiten. Beide Anbieter sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert (Stand Dezember 2026); darauf stützt sich die Datenübermittlung.</p>',
-     '<p>Jotform and Netlify may process data in the USA. Both providers are certified under the Swiss-U.S. Data Privacy Framework (as of December 2026); the data transfer is based on this.</p>'),
+    ('<p>Jotform und Netlify können Daten in den USA bearbeiten. Beide Anbieter sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert (geprüft auf der offiziellen Liste, Dezember 2026); darauf stützt sich die Datenübermittlung. Die Kartenbilder der OpenStreetMap Foundation werden über das weltweite Servernetz des US-Anbieters Fastly ausgeliefert; Ihre IP-Adresse kann dabei auch in den USA bearbeitet werden.</p>',
+     '<p>Jotform and Netlify may process data in the USA. Both providers are certified under the Swiss-U.S. Data Privacy Framework (checked on the official list, December 2026); the data transfer is based on this. Map images from the OpenStreetMap Foundation are delivered via the worldwide server network of the US provider Fastly; your IP address may therefore also be processed in the USA.</p>'),
     ('<h3>8. Aufbewahrung</h3>', '<h3>8. Retention</h3>'),
     ('<p>Die Anmeldedaten werden für jede Saison neu erhoben. Wir löschen sie spätestens 1 Jahr nach Ende der Saison. Die Daten in der NDS bewahrt das BASPO nach seinen eigenen Vorgaben auf.</p>',
      '<p>Sign-up data is collected anew for each season. We delete it no later than 1 year after the end of the season. FOSPO retains the data in the NDS in accordance with its own rules.</p>'),

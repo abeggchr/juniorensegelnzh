@@ -107,6 +107,18 @@ function rate_limit_ok(array $cfg): bool
     if (!is_dir($ordner) && !@mkdir($ordner, 0700, true)) {
         return true; // ohne Ordner kein Limit, aber Versand nicht blockieren
     }
+    // Ordner liegt im Web-Verzeichnis: Zugriff von aussen sperren (Apache 2.2 und 2.4)
+    if (!is_file($ordner . '/.htaccess')) {
+        @file_put_contents($ordner . '/.htaccess',
+            "<IfModule mod_authz_core.c>\n  Require all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\n  Deny from all\n</IfModule>\n");
+    }
+    // Geheimes Salz, damit sich der IP-Hash nicht durch Durchprobieren aller IPv4-Adressen umkehren lässt
+    $salzDatei = $ordner . '/salz.txt';
+    $salz = is_file($salzDatei) ? trim((string)file_get_contents($salzDatei)) : '';
+    if ($salz === '') {
+        $salz = bin2hex(random_bytes(32));
+        @file_put_contents($salzDatei, $salz);
+    }
     $datei = $ordner . '/zaehler.json';
     $fh = fopen($datei, 'c+');
     if ($fh === false) {
@@ -115,7 +127,7 @@ function rate_limit_ok(array $cfg): bool
     flock($fh, LOCK_EX);
     $daten = json_decode((string)stream_get_contents($fh), true) ?: [];
     $jetzt = time();
-    $schluessel = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . date('Y-m-d') . '|' . __FILE__);
+    $schluessel = hash_hmac('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . date('Y-m-d'), $salz);
     foreach ($daten as $k => $zeiten) {
         $daten[$k] = array_values(array_filter($zeiten, fn($t) => $jetzt - $t < 3600));
         if ($daten[$k] === []) {

@@ -34,7 +34,7 @@
 
     <!-- Bootstrap core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/custom.css?v=2026-12-12o" rel="stylesheet">
+    <link href="css/custom.css?v=2026-12-12p" rel="stylesheet">
 
 </head>
 <!-- NAVBAR
@@ -72,23 +72,25 @@
     <p>Wir setzen keine Cookies und keine Analyse- oder Tracking-Dienste ein. Unser Hosting-Anbieter Netlify (USA) speichert beim Aufruf technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit sowie die aufgerufene Seite, um die Website auszuliefern und abzusichern.</p>
 
     <h3>3. Karte</h3>
-    <p>Die Karte auf der Seite «Clubs» lädt Kartendaten von OpenStreetMap und die Software Leaflet von unpkg.com. Dabei wird Ihre IP-Adresse an diese Anbieter übermittelt.</p>
+    <p>Die Karte auf der Seite «Clubs» lädt Kartenbilder vom Kartenserver der OpenStreetMap Foundation (Grossbritannien). Dabei wird Ihre IP-Adresse an diesen Anbieter übermittelt. Die Kartensoftware Leaflet liegt auf unserem eigenen Server.</p>
 
     <h3>4. Anmeldung</h3>
-    <p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA). Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Geburtsdatum, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien) sowie die AHV-Nummer.
-        Wir verwenden diese Daten ausschliesslich, um das Training, die Clubmitgliedschaft und die Sicherheit auf dem Wasser zu organisieren.</p>
+    <p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA). Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Adresse, Geburtsdatum, Geschlecht, Segelerfahrung, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien, Schwimmfähigkeit) sowie die AHV-Nummer.
+        Wir verwenden diese Daten ausschliesslich, um das Training, die Clubmitgliedschaft und die Sicherheit auf dem Wasser zu organisieren.
+        Das Formular und ein zugehöriges Skript werden direkt von Jotform geladen; dabei gilt auch die Datenschutzerklärung von Jotform, und Jotform kann eigene Cookies setzen.</p>
 
     <h3>5. Kontaktformular</h3>
     <p>Wenn Sie uns über das Kontaktformular schreiben, bearbeiten wir Ihren Namen, Ihre E-Mail-Adresse, das gewählte Thema, optional das Alter des Kindes und Ihre Nachricht, um Ihre Anfrage zu beantworten.
         Das Formular wird über das Webhosting des Segel-Club Enge beim Schweizer Anbieter Green.ch AG verarbeitet und per E-Mail an die zuständige Person der Clubs weitergeleitet. Die Nachricht wird auf dem Server nicht gespeichert.
-        Zum Schutz vor Missbrauch speichern wir die IP-Adresse höchstens eine Stunde lang und nur in verschlüsselter (gehashter) Form.</p>
+        Zum Schutz vor Missbrauch speichern wir statt der IP-Adresse nur einen nicht umkehrbaren Prüfwert (Hash mit geheimem Schlüssel); Einträge, die älter als eine Stunde sind, werden beim nächsten Aufruf gelöscht.
+        Ist der Versand über den Server nicht verfügbar, öffnet das Formular stattdessen Ihr E-Mail-Programm mit der vorbereiteten Nachricht; diese geht dann über Ihren eigenen E-Mail-Anbieter an uns.</p>
 
     <h3>6. Weitergabe</h3>
     <p>Die Daten erhalten nur die Juniorenverantwortlichen und Trainer:innen der drei Clubs. Für die Kursdurchführung über Jugend+Sport erfassen wir Name, Geburtsdatum und AHV-Nummer in der Nationalen Datenbank Sport (NDS) des Bundesamts für Sport (BASPO). Dafür ist die AHV-Nummer zwingend.
         Mit Ihrer Einwilligung geben wir die nötigen Daten zudem an die REGA (REGA4you) weiter. Wir verkaufen keine Daten.</p>
 
     <h3>7. Ausland</h3>
-    <p>Jotform und Netlify können Daten in den USA bearbeiten. Beide Anbieter sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert (Stand Dezember 2026); darauf stützt sich die Datenübermittlung.</p>
+    <p>Jotform und Netlify können Daten in den USA bearbeiten. Beide Anbieter sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert (geprüft auf der offiziellen Liste, Dezember 2026); darauf stützt sich die Datenübermittlung. Die Kartenbilder der OpenStreetMap Foundation werden über das weltweite Servernetz des US-Anbieters Fastly ausgeliefert; Ihre IP-Adresse kann dabei auch in den USA bearbeitet werden.</p>
 
     <h3>8. Aufbewahrung</h3>
     <p>Die Anmeldedaten werden für jede Saison neu erhoben. Wir löschen sie spätestens 1 Jahr nach Ende der Saison. Die Daten in der NDS bewahrt das BASPO nach seinen eigenen Vorgaben auf.</p>
@@ -129,6 +131,6 @@
 </footer>
 
 <script src="js/bootstrap.bundle.min.js"></script>
-<script src="js/webmcp.js?v=2026-12-12o"></script>
+<script src="js/webmcp.js?v=2026-12-12p"></script>
 </body>
 </html>

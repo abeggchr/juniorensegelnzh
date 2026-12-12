@@ -3,7 +3,8 @@ var map = L.map('map-canvas').setView([47.3576382, 8.5421348], 14);
 
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
-    attribution: '&copy; OpenStreetMap contributors'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' +
+        ((document.documentElement.lang || '').toLowerCase().indexOf('en') === 0 ? ' contributors' : '-Mitwirkende')
 }).addTo(map);
 
 [

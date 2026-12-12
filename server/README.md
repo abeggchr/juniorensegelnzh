@@ -58,6 +58,7 @@ Nach dem Netlify-Deploy auf `contact.html` eine Testnachricht pro Thema schicken
 - Empfänger werden nur serverseitig aus der Konfiguration gewählt (keine Adresse aus dem Formular)
 - nur POST, Origin-Prüfung, Weiterleitung nur auf die konfigurierten Danke-/Fehler-URLs
 - Honeypot-Feld und Mindestzeit gegen Bots
-- max. 5 Nachrichten pro Stunde und IP (IP nur gehasht, Einträge verfallen nach 1 h)
+- max. 5 Nachrichten pro Stunde und IP (IP nur als HMAC mit geheimem Salz `kontakt-daten/salz.txt`, Einträge älter als 1 h werden beim nächsten Aufruf gelöscht)
+- `kontakt-daten/` wird per `.htaccess` gesperrt (legt das Skript selbst an); nach dem Upload prüfen: `https://kontakt.juniorensegelnzh.ch/kontakt-daten/zaehler.json` und `.../kontakt-daten/salz.txt` müssen 403 liefern
 - Schutz vor Header-Injection (Reply-To wird geprüft, Betreff kommt aus der Konfiguration)
 - Nachrichten werden nicht gespeichert
