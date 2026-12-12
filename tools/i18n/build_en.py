@@ -456,6 +456,8 @@ T['impressum'] = meta(
     ('<p>Juniorensegeln Zürich, ein gemeinsames Angebot von Segel-Club Enge (SCE), Zürcher Segel Club (ZSC) und Zürcher Yacht Club (ZYC)<br />',
      '<p>Juniorensegeln Zürich, a joint programme of Segel-Club Enge (SCE), Zürcher Segel Club (ZSC) and Zürcher Yacht Club (ZYC)<br />'),
     ('        E-Mail: <a', '        Email: <a'),
+    ('        Postadresse (nur Briefpost): Segel-Club Enge, 8000 Zürich<br />', '        Postal address (letters only): Segel-Club Enge, 8000 Zürich<br />'),
+    ('        Clubhaus Segel-Club Enge: Mythenquai 317, 8038 Zürich<br />', '        Segel-Club Enge clubhouse: Mythenquai 317, 8038 Zürich<br />'),
     ('<h3>Haftung</h3>', '<h3>Liability</h3>'),
     ('''<p>Wir prüfen die Inhalte dieser Website sorgfältig, übernehmen aber keine Gewähr für ihre Richtigkeit, Vollständigkeit und Aktualität.
         Für die Inhalte verlinkter Websites sind ausschliesslich deren Betreiber verantwortlich.</p>''',
@@ -474,9 +476,9 @@ T['datenschutz'] = meta(
     ('<h1>Datenschutzerklärung</h1>', '<h1>Privacy policy</h1>\n    ' + LEGAL_NOTE % 'datenschutz'),
     ('<h3>1. Verantwortlich</h3>', '<h3>1. Controller</h3>'),
     ('''<p>Für die Bearbeitung von Personendaten auf dieser Website sind der Segel-Club Enge (SCE), der Zürcher Segel Club (ZSC) und der Zürcher Yacht Club (ZYC) gemeinsam verantwortlich.
-        Kontakt: <a href="mailto:segeln@juniorensegelnzh.ch">segeln@juniorensegelnzh.ch</a>. Es gilt das Schweizer Datenschutzgesetz (DSG).</p>''',
+        Kontakt: <a href="mailto:segeln@juniorensegelnzh.ch">segeln@juniorensegelnzh.ch</a>, Postadresse: Segel-Club Enge, 8000 Zürich. Es gilt das Schweizer Datenschutzgesetz (DSG).</p>''',
      '''<p>Segel-Club Enge (SCE), Zürcher Segel Club (ZSC) and Zürcher Yacht Club (ZYC) are jointly responsible for the processing of personal data on this website.
-        Contact: <a href="mailto:segeln@juniorensegelnzh.ch">segeln@juniorensegelnzh.ch</a>. The Swiss Federal Act on Data Protection (FADP) applies.</p>'''),
+        Contact: <a href="mailto:segeln@juniorensegelnzh.ch">segeln@juniorensegelnzh.ch</a>, postal address: Segel-Club Enge, 8000 Zürich. The Swiss Federal Act on Data Protection (FADP) applies.</p>'''),
     ('<h3>2. Besuch der Website</h3>', '<h3>2. Visiting the website</h3>'),
     ('<p>Wir setzen keine Cookies und keine Analyse- oder Tracking-Dienste ein. Unser Hosting-Anbieter Netlify (USA) speichert beim Aufruf technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit sowie die aufgerufene Seite, um die Website auszuliefern und abzusichern.</p>',
      '<p>We do not use cookies or any analytics or tracking services. When you visit the website, our hosting provider Netlify (USA) stores technically necessary data such as your IP address, the date and time and the page requested, in order to deliver and secure the website.</p>'),
@@ -484,10 +486,10 @@ T['datenschutz'] = meta(
     ('<p>Die Karte auf der Seite «Clubs» lädt Kartenbilder vom Kartenserver der OpenStreetMap Foundation (Grossbritannien). Dabei wird Ihre IP-Adresse an diesen Anbieter übermittelt. Die Kartensoftware Leaflet liegt auf unserem eigenen Server.</p>',
      '<p>The map on the "Clubs" page loads map images from the tile server of the OpenStreetMap Foundation (United Kingdom). In doing so, your IP address is transmitted to this provider. The Leaflet map software is hosted on our own server.</p>'),
     ('<h3>4. Anmeldung</h3>', '<h3>4. Sign-up</h3>'),
-    ('''<p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA). Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Adresse, Geburtsdatum, Geschlecht, Segelerfahrung, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien, Schwimmfähigkeit) sowie die AHV-Nummer.
+    ('''<p>Für die Anmeldung zum Training nutzen wir ein Formular des Anbieters Jotform (USA), das die Eltern bzw. Erziehungsberechtigten ausfüllen. Wir bearbeiten die Angaben zu Segler:in und Eltern bzw. Notfallkontakten, darunter Kontaktdaten, Adresse, Geburtsdatum, Geschlecht, Segelerfahrung, Grund- und Gesundheitsangaben (Gewicht, Grösse, Allergien, Schwimmfähigkeit) sowie die AHV-Nummer.
         Wir verwenden diese Daten ausschliesslich, um das Training, die Clubmitgliedschaft und die Sicherheit auf dem Wasser zu organisieren.
         Das Formular und ein zugehöriges Skript werden direkt von Jotform geladen; dabei gilt auch die Datenschutzerklärung von Jotform, und Jotform kann eigene Cookies setzen.</p>''',
-     '''<p>For signing up for training we use a form provided by Jotform (USA). We process information about the sailor and their parents or emergency contacts, including contact details, address, date of birth, gender, sailing experience, basic and health information (weight, height, allergies, swimming ability) and the AHV number (Swiss social security number).
+     '''<p>For signing up for training we use a form provided by Jotform (USA), which is filled in by the parents or legal guardians. We process information about the sailor and their parents or emergency contacts, including contact details, address, date of birth, gender, sailing experience, basic and health information (weight, height, allergies, swimming ability) and the AHV number (Swiss social security number).
         We use this data exclusively to organise training, club membership and safety on the water.
         The form and an associated script are loaded directly from Jotform; Jotform's own privacy policy also applies, and Jotform may set its own cookies.</p>'''),
     ('<h3>5. Kontaktformular</h3>', '<h3>5. Contact form</h3>'),
@@ -508,8 +510,8 @@ T['datenschutz'] = meta(
     ('<p>Jotform und Netlify können Daten in den USA bearbeiten. Beide Anbieter sind unter dem Swiss-U.S. Data Privacy Framework zertifiziert (geprüft auf der offiziellen Liste, Dezember 2026); darauf stützt sich die Datenübermittlung. Die Kartenbilder der OpenStreetMap Foundation werden über das weltweite Servernetz des US-Anbieters Fastly ausgeliefert; Ihre IP-Adresse kann dabei auch in den USA bearbeitet werden.</p>',
      '<p>Jotform and Netlify may process data in the USA. Both providers are certified under the Swiss-U.S. Data Privacy Framework (checked on the official list, December 2026); the data transfer is based on this. Map images from the OpenStreetMap Foundation are delivered via the worldwide server network of the US provider Fastly; your IP address may therefore also be processed in the USA.</p>'),
     ('<h3>8. Aufbewahrung</h3>', '<h3>8. Retention</h3>'),
-    ('<p>Die Anmeldedaten werden für jede Saison neu erhoben. Wir löschen sie spätestens 1 Jahr nach Ende der Saison. Die Daten in der NDS bewahrt das BASPO nach seinen eigenen Vorgaben auf.</p>',
-     '<p>Sign-up data is collected anew for each season. We delete it no later than 1 year after the end of the season. FOSPO retains the data in the NDS in accordance with its own rules.</p>'),
+    ('<p>Die Anmeldedaten werden für jede Saison neu erhoben. Wir löschen sie spätestens 1 Jahr nach Ende der Saison. Die Daten in der NDS bewahrt das BASPO nach seinen eigenen Vorgaben auf. Nachrichten aus dem Kontaktformular löschen wir nach 12 Monaten.</p>',
+     '<p>Sign-up data is collected anew for each season. We delete it no later than 1 year after the end of the season. FOSPO retains the data in the NDS in accordance with its own rules. We delete messages from the contact form after 12 months.</p>'),
     ('<h3>9. Ihre Rechte</h3>', '<h3>9. Your rights</h3>'),
     ('''<p>Sie können jederzeit Auskunft über Ihre Daten verlangen und deren Berichtigung oder Löschung fordern. Eine Einwilligung können Sie widerrufen. Schreiben Sie dazu an <a href="mailto:segeln@juniorensegelnzh.ch">segeln@juniorensegelnzh.ch</a>.
         Sie können sich ausserdem beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) beschweren.</p>''',
