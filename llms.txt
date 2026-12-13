@@ -1,0 +1,52 @@
+# Juniorensegeln Zürich (JSZH)
+
+> Segeln für Kinder und Jugendliche in Zürich: ein gemeinsames Angebot der drei Stadtzürcher Segelclubs Segel-Club Enge (SCE), Zürcher Segel Club (ZSC) und Zürcher Yacht Club (ZYC). Trainiert wird im Optimist, ILCA, 29er, J/70 und auf Yachten.
+
+Die Junioren können an allen Trainingsangeboten der drei Clubs teilnehmen, egal in welchem Club sie Mitglied sind. Eine Mitgliedschaft in einem der drei Clubs ist Pflicht. Die Trainings laufen über Jugend+Sport (J+S); die Trainerinnen und Trainer sind ausgebildete J+S-Leiter. Die Anmeldung ist für alle drei Clubs gleich.
+
+## Bootsklassen
+
+- [Optimist](https://www.juniorensegelnzh.ch/boats.html#optimist): Einstiegsjolle für Kinder, 7 bis 14 Jahre, 1 Person. Training beim SCE, mittwochs 16:30–19:30 Uhr, für Fortgeschrittene zusätzlich montags. Kurse für Anfänger bei der Kindersegelschule Zürichsee.
+- [ILCA (Laser)](https://www.juniorensegelnzh.ch/boats.html#laser): olympische Einhandjolle in drei Segelgrössen (ILCA 4, 6 und 7), ab 14 Jahren, 1 Person. Training beim ZSC, je nach Gruppe Mo, Mi, Fr ab 17 Uhr oder Sa am Vormittag. Beim ZSC stehen zehn ILCA bereit.
+- [29er](https://www.juniorensegelnzh.ch/boats.html#29): schneller Skiff mit Trapez und Gennaker, 14 bis 18 Jahre, 2 Personen. Training beim ZYC, mittwochs ab 17 Uhr. Für Jugendliche mit Regattaerfahrung auf Jollen.
+- [Yacht](https://www.juniorensegelnzh.ch/boats.html#yacht): sportliche Yachten von etwa 8 m (Klasse mOcean), 14 bis 20 Jahre, 3–6 Personen. Training beim ZYC, mittwochs ab 17 Uhr; Anfängergruppe mit Ziel D-Schein, Fortgeschrittene für Yachtregatten. Im Yacht-Training kann auch die J/70 eingesetzt werden; das J/70-Training der Clubs baut darauf auf und bereitet auf Team-Regatten vor.
+- [J/70](https://www.juniorensegelnzh.ch/boats.html#j70): Zusatzangebot einzelner Clubs, nicht Teil des gemeinsamen Jahresprogramms; keine Anmeldung über diese Website. Kielboot für 4–5 Personen, ab 14 Jahren, Einheitsboot der Swiss Sailing League. Auskunft beim Club.
+
+## Clubs
+
+- [Segel-Club Enge (SCE)](https://www.segelclubenge.ch/junioren): Mythenquai 317, 8038 Zürich. Junioren-Training: Optimist.
+- [Zürcher Yacht Club (ZYC)](https://www.zyc.ch/de/juga-nachwuchs/die-juga-idee): General-Guisan-Quai 17, 8002 Zürich. Junioren-Training: 29er, Yacht.
+- [Zürcher Segel Club (ZSC)](https://www.z-s-c.ch/youth): Bellerivestrasse 146, 8008 Zürich. Junioren-Training: ILCA.
+
+## Saison, Kosten und Anmeldung
+
+- Die Saison dauert von März/April bis Oktober, trainiert wird an Schultagen.
+- Kosten pro Saison: Mitgliedschaft CHF 100.–, Trainingsbeitrag CHF 150.–, dazu eine Bootsmiete je nach Bootsklasse.
+- Für neue Seglerinnen und Segler ist ein Schwimmnachweis im Hallenbad obligatorisch.
+- Die Anmeldung startet jeweils im November über das Anmeldeformular, Anmeldeschluss ist im Januar. Die genauen Daten stehen im Formular. Die Bestätigungen folgen im Februar.
+- [Anmeldung](https://www.juniorensegelnzh.ch/subscription.html): ein Formular für alle Clubs und Bootsklassen.
+- [Fragen & Antworten](https://www.juniorensegelnzh.ch/faq.html): Alter, Kosten, Ausrüstung, Schnuppern, Trainingszeiten, J+S, Versicherung.
+
+## Kontakt
+
+- Allgemein: segeln@juniorensegelnzh.ch
+- Segel-Club Enge (Optimist): sce@juniorensegelnzh.ch
+- Zürcher Yacht Club (29er, Yacht): zyc@juniorensegelnzh.ch
+- Zürcher Segel Club (ILCA): zsc@juniorensegelnzh.ch
+- [Kontaktformular](https://www.juniorensegelnzh.ch/contact.html)
+
+## English
+
+The website is also available in English: [Juniorensegeln Zürich (English)](https://www.juniorensegelnzh.ch/en/). Youth sailing for children and teenagers in Zurich, a joint programme of Segel-Club Enge, Zürcher Segel Club and Zürcher Yacht Club; boat classes Optimist, ILCA, 29er, J/70 and yacht. The sign-up form is in German.
+
+- [Boat classes](https://www.juniorensegelnzh.ch/en/boats.html)
+- [Clubs](https://www.juniorensegelnzh.ch/en/clubs.html)
+- [Questions & answers](https://www.juniorensegelnzh.ch/en/faq.html)
+- [Contact](https://www.juniorensegelnzh.ch/en/contact.html)
+
+## Optional
+
+- [Volltext aller Seiten](https://www.juniorensegelnzh.ch/llms-full.txt): Inhalt der Hauptseiten als Text, automatisch aus der Website erzeugt.
+- [Startseite](https://www.juniorensegelnzh.ch/)
+- [Impressum](https://www.juniorensegelnzh.ch/impressum.html)
+- [Datenschutz](https://www.juniorensegelnzh.ch/datenschutz.html)
