@@ -453,8 +453,8 @@ T['impressum'] = meta(
     'Impressum – Juniorensegeln Zürich', 'Legal notice – Juniorensegeln Zürich') + [
     ('<h1>Impressum</h1>', '<h1>Legal notice</h1>\n    ' + LEGAL_NOTE % 'impressum'),
     ('<h3>Betreiber der Website</h3>', '<h3>Website operator</h3>'),
-    ('<p>Juniorensegeln Zürich ist ein gemeinsames Angebot der folgenden drei Vereine. Sie betreiben diese Website gemeinsam und haften solidarisch.</p>',
-     '<p>Juniorensegeln Zürich is a joint programme of the following three clubs. They operate this website jointly and are jointly and severally liable.</p>'),
+    ('<p>Juniorensegeln Zürich ist ein gemeinsames Angebot der folgenden drei Vereine. Sie betreiben diese Website gemeinsam und haften für deren Inhalt solidarisch. Für die Durchführung der Trainings haftet der jeweils durchführende Club.</p>',
+     '<p>Juniorensegeln Zürich is a joint programme of the following three clubs. They operate this website jointly and are jointly and severally liable for its content. Each club is liable for the training sessions it runs.</p>'),
     ('Postadresse (nur Briefpost): Segel-Club Enge, 8000 Zürich<br />', 'Postal address (letters only): Segel-Club Enge, 8000 Zürich<br />'),
     ('Clubhaus: Mythenquai 317, 8038 Zürich<br />', 'Clubhouse: Mythenquai 317, 8038 Zürich<br />'),
     ('<p>Kontakt für alle drei Clubs: <a', '<p>Contact for all three clubs: <a'),
