@@ -9,7 +9,7 @@
     var EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
     var TX = EN ? {
         'Kurs': 'Course', 'Training': 'Training', '1 Person pro Boot': '1 person per boat', '2 Personen pro Boot': '2 people per boat',
-        'Anfängergruppe': "Beginners' group", 'Fortgeschrittene': 'Intermediate group', '3–4 Personen pro Boot': '3–4 people per boat',
+        'Anfängergruppe': "Beginners' group", 'Fortgeschrittene': 'Intermediate group', '4–5 Personen pro Boot': '4–5 people per boat',
         'Einstieg ins Segeln im Optimist-Kurs bzw. in der Kindersegelschule.': "Learn to sail in an Optimist course or at the children's sailing school.",
         'Regelmässiges Training im Opti, vom Einsteiger bis zur Regatta.': 'Regular Opti training, from beginner to racing.',
         'Die Einhand-Jolle ab 14 Jahren, für Einsteiger bis Regatta.': 'The single-handed dinghy from 14 years, for beginners to racing.',
@@ -51,7 +51,7 @@
         j29:       { name: '29er', sub: t('2 Personen pro Boot'), href: '#29', text: t('Schneller Zweihand-Skiff mit Trapez und Gennaker für Fortgeschrittene.') },
         yachtEin:  { name: 'Yacht', sub: t('Anfängergruppe'), href: '#yacht', text: t('Segeln im Team (3–6 Personen), mit dem Ziel D-Schein-Prüfung.') },
         yacht:     { name: 'Yacht', sub: t('Fortgeschrittene'), href: '#yacht', text: t('Regattasegeln auf Yachten im Team (3–6 Personen).') },
-        j70:       { name: 'J/70', sub: t('3–4 Personen pro Boot'), href: '#j70', text: t('Zusatzangebot einzelner Clubs, nicht im gemeinsamen Programm. Keine Anmeldung über diese Website: Frag direkt beim Club nach.') }
+        j70:       { name: 'J/70', sub: t('4–5 Personen pro Boot'), href: '#j70', text: t('Zusatzangebot einzelner Clubs, nicht im gemeinsamen Programm. Keine Anmeldung über diese Website: Frag direkt beim Club nach.') }
     };
 
     var FRAGEN = {
