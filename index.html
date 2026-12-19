@@ -1,150 +1,293 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de-CH">
 <head>
     <meta charset="utf-8">
     <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <link rel="shortcut icon" href="assets/favicon.png">
+    <meta name="description" content="Segeln für Kinder und Jugendliche in Zürich: SCE, ZSC und ZYC bieten gemeinsam Training im Optimist, ILCA, 29er, J/70 und auf Yachten an.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="assets/brand/favicon-16.png" sizes="16x16" type="image/png">
+    <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#0A1A4A">
+    <link rel="canonical" href="https://www.juniorensegelnzh.ch/">
+    <link rel="alternate" hreflang="de-CH" href="https://www.juniorensegelnzh.ch/">
+    <link rel="alternate" hreflang="en" href="https://www.juniorensegelnzh.ch/en/">
+    <link rel="alternate" hreflang="x-default" href="https://www.juniorensegelnzh.ch/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Juniorensegeln Zürich">
+    <meta property="og:locale" content="de_CH">
+    <meta property="og:locale:alternate" content="en_GB">
+    <meta property="og:title" content="Kinder- und Jugendsegeln – Juniorensegeln Zürich">
+    <meta property="og:description" content="Segeln für Kinder und Jugendliche in Zürich: SCE, ZSC und ZYC bieten gemeinsam Training im Optimist, ILCA, 29er, J/70 und auf Yachten an.">
+    <meta property="og:url" content="https://www.juniorensegelnzh.ch/">
+    <meta property="og:image" content="https://www.juniorensegelnzh.ch/assets/j70/hero.jpg">
+    <meta property="og:image:width" content="2000">
+    <meta property="og:image:height" content="1000">
+    <meta property="og:image:alt" content="J/70 mit rotem Gennaker unter Segeln">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SportsOrganization",
+      "@id": "https://www.juniorensegelnzh.ch/#organization",
+      "name": "Juniorensegeln Zürich",
+      "alternateName": [
+        "JSZH"
+      ],
+      "url": "https://www.juniorensegelnzh.ch/",
+      "logo": "https://www.juniorensegelnzh.ch/assets/brand/logo.png",
+      "email": "segeln@juniorensegelnzh.ch",
+      "sport": "Segeln",
+      "description": "Ein gemeinsames Angebot von Segel-Club Enge, Zürcher Segel Club und Zürcher Yacht Club: Segeltraining für Kinder und Jugendliche im Optimist, ILCA, 29er, J/70 und auf Yachten.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Zürich"
+      },
+      "member": [
+        {
+          "@type": "SportsOrganization",
+          "name": "Segel-Club Enge",
+          "url": "https://www.segelclubenge.ch/junioren",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Mythenquai 317",
+            "postalCode": "8038",
+            "addressLocality": "Zürich",
+            "addressCountry": "CH"
+          }
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Zürcher Yacht Club",
+          "url": "https://www.zyc.ch/de/juga-nachwuchs/die-juga-idee",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "General-Guisan-Quai 17",
+            "postalCode": "8002",
+            "addressLocality": "Zürich",
+            "addressCountry": "CH"
+          }
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Zürcher Segel Club",
+          "url": "https://www.z-s-c.ch/youth",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Bellerivestrasse 146",
+            "postalCode": "8008",
+            "addressLocality": "Zürich",
+            "addressCountry": "CH"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.juniorensegelnzh.ch/#website",
+      "url": "https://www.juniorensegelnzh.ch/",
+      "name": "Juniorensegeln Zürich",
+      "inLanguage": "de-CH",
+      "publisher": {
+        "@id": "https://www.juniorensegelnzh.ch/#organization"
+      }
+    }
+  ]
+}
+    </script>
 
-    <title>Junioren Segeln Stadt Zürich</title>
+    <title>Kinder- und Jugendsegeln – Juniorensegeln Zürich</title>
 
     <!-- Bootstrap core CSS -->
+    <link rel="preload" href="assets/j70/hero.webp" as="image" type="image/webp" fetchpriority="high">
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/bootstrap-theme.min.css" rel="stylesheet">
-    <link href="css/custom.css" rel="stylesheet">
+    <link href="css/custom.css?v=2026-12-13a" rel="stylesheet">
 
 </head>
 <!-- NAVBAR
 ================================================== -->
 <body>
 
-<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
-    <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
+<nav class="navbar navbar-expand-lg site-nav fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-clubs" aria-hidden="true"><img src="assets/club-sce.webp" alt="" width="24" height="24"><img src="assets/club-zsc.webp" alt="" width="24" height="24"><img src="assets/club-zyc.webp" alt="" width="24" height="24"></span><span>Juniorensegeln <strong>Zürich</strong></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Navigation ein-/ausblenden">
+            <span class="navbar-toggler-icon"></span>
         </button>
-    </div>
-    <div class="navbar-collapse collapse">
-        <ul class="nav navbar-nav">
-            <li class="active"><a href="#">Home</a></li>
-            <li><a href="boats.html">Bootsklassen</a></li>
-            <li><a href="clubs.html">Clubs</a></li>
-            <li><a href="subscription.html">Anmeldung</a></li>
-            <li><a href="contact.html">Kontakt</a></li>
-        </ul>
+        <div id="navbar" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="boats.html">Bootsklassen</a></li>
+                <li class="nav-item"><a class="nav-link" href="clubs.html">Clubs</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Kontakt</a></li>
+                <li class="nav-item"><a class="nav-link nav-lang" href="en/index.html" hreflang="en" lang="en" title="English version"><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a></li>
+                <li class="nav-item ms-lg-3"><a class="btn btn-accent btn-cta" href="subscription.html">Jetzt anmelden</a></li>
+            </ul>
+        </div>
     </div>
 </nav>
 
 
-<div class="jumbotron">
+<header class="home-hero">
     <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                <h1>Wellen, Wind & coole Leute!</h1>
-                <br />
-                <p>Bei uns ist auch der Kleinste ein Kapitän, auf dem grössten Sportplatz der Stadt.</p>
-                <p>Die drei Stadtzürcher Segelclubs SCE, ZSC und ZYC engagieren sich seit Jahrzehnten um
-                    Kindern und Jugendlichen den Einstieg in den Segelsport zu ermöglichen. </p>
+        <div class="home-hero-content">
+            <div class="hero-clubs">
+                <img src="assets/club-sce.webp" alt="Segel-Club Enge" width="64" height="64">
+                <img src="assets/club-zsc.webp" alt="Zürcher Segel Club" width="64" height="64">
+                <img src="assets/club-zyc.webp" alt="Zürcher Yacht Club" width="64" height="64">
+            </div>
+            <p class="eyebrow">Segeln für Kinder und Jugendliche in Zürich</p>
+            <h1>Wellen, Wind &amp; coole Leute!</h1>
+            <p class="lead">Bei uns ist auch der Kleinste ein Kapitän, auf dem grössten Sportplatz der Stadt.</p>
+            <p class="hero-intro">Seit vielen Jahren bieten wir in Juniorensegeln Zürich ein Kinder- und Jugendsegelprogramm an. Jedes Jahr segeln bei uns über 120 Kinder und Jugendliche – von den ersten Schlägen in der Kindersegelschule bis zur Regatta.</p>
+            <div class="hero-actions">
+                <a class="btn btn-accent btn-lg" href="subscription.html">Jetzt anmelden</a>
+                <a class="btn btn-outline-light btn-lg" href="boats.html#bootsfinder">Bootsklasse finden</a>
             </div>
         </div>
     </div>
-</div>
+</header>
 
-<div class="container">
-    <div class="row">
-        <div class="col-md-6">
-            <div class="alert alert-info js-home">
-            <h2>Wie kann ich mitmachen?</h2>
-            <ol id="home">
-                <li>Wähle die <a href="boats.html">Bootsklasse</a></li>
-                <li>Wähle den <a href="clubs.html">Club</a></li>
-                <li><a href="subscription.html">Melde dich an</a></li>
-                <li>... Leinen los!</li>
+<main>
+    <section class="section-steps">
+        <div class="container">
+            <h2 class="section-title">In vier Schritten aufs Wasser</h2>
+            <ol class="steps">
+                <li><span class="step-no">1</span><div><h3>Bootsklasse wählen</h3><p>Finde das passende Boot nach Alter und Erfahrung. <a href="boats.html">Zu den Bootsklassen</a></p></div></li>
+                <li><span class="step-no">2</span><div><h3>Club wählen</h3><p>SCE, ZSC oder ZYC: Du kannst bei allen drei mittrainieren. <a href="clubs.html">Zu den Clubs</a></p></div></li>
+                <li><span class="step-no">3</span><div><h3>Anmelden</h3><p>Formular ausfüllen, wir melden uns bei dir. <a href="subscription.html">Zur Anmeldung</a></p></div></li>
+                <li><span class="step-no">4</span><div><h3>Leinen los!</h3><p>Ab aufs Wasser mit erfahrenen Trainerinnen und Trainern.</p></div></li>
             </ol>
-                </div>
-            <p>
-                Auf dieser Seite geben wir eine Orientierungshilfe für alle Kinder und Jugendlichen, die sich für den
-                Einstieg in den Segelsport interessieren.
-                Die Junioren können an allen Trainingsangeboten der drei Clubs teilnehmen. Dabei spielt es keine Rolle
-                in welchem der drei Clubs sie Mitglied sind.
-            </p>
-
-            <p>
-                Die Ausbildung
-                erfolgt mit bestens ausgebildeten Trainern, die mehrheitlich aus dem eigenen Nachwuchs stammen.
-                Entsprechend den jeweiligen Fähigkeiten, werden die Junioren an den Segelsport herangeführt und
-                auch an nationale wie internationale Regatten begleitet.
-            </p>
-
-            <p>
-                Die Junioren sind in allen Clubs integraler Bestandteil des Clublebens
-                und können entsprechend ihren Bedürfnissen daran teilnehmen.
-            </p>
         </div>
-        <div class="col-md-6">
-            <div id="carousel-home" class="carousel slide" data-ride="carousel">
-                <ol class="carousel-indicators">
-                    <li data-target="#carousel-home" data-slide-to="0" class="active"></li>
-                    <li data-target="#carousel-home" data-slide-to="1" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="2" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="3" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="4" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="5" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="6" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="7" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="8" class=""></li>
-                    <li data-target="#carousel-home" data-slide-to="9" class=""></li>
-                </ol>
-                <div class="carousel-inner">
-                    <div class="item active">
-                        <img src="assets/29er/slide1.jpg" alt="29er"/>
+    </section>
+
+    <section class="section-classes">
+        <div class="container">
+            <h2 class="section-title">Unsere Bootsklassen</h2>
+            <p class="section-lead">Vom ersten Schlag im Optimist bis zur Regatta im Team.</p>
+            <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+                <a class="class-card" href="boats.html#optimist">
+                    <div class="class-card-media"><img src="assets/optimist/slide1.webp" alt="Junioren im Optimist" loading="lazy" width="1200" height="799" decoding="async"></div>
+                    <div class="class-card-body">
+                        <span class="class-card-meta">7–14 Jahre · 1 Person</span>
+                        <h3>Optimist</h3>
+                        <p>Der Einstieg: kleine, sichere Jolle für Kinder. Mit Kursen für Anfänger.</p>
                     </div>
-                    <div class="item">
-                        <img src="assets/420/slide2.jpg" alt="420"/>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a class="class-card" href="boats.html#laser">
+                    <div class="class-card-media"><img src="assets/laser/slide4.webp" alt="Juniorin im ILCA am Wind" loading="lazy" width="1200" height="800" decoding="async"></div>
+                    <div class="class-card-body">
+                        <span class="class-card-meta">ab 14 Jahren · 1 Person</span>
+                        <h3>ILCA</h3>
+                        <p>Die olympische Einhandjolle in drei Segelgrössen: ILCA 4, 6 und 7.</p>
                     </div>
-                    <div class="item">
-                        <img src="assets/laser/slide1.jpg" alt="laser"/>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a class="class-card" href="boats.html#29">
+                    <div class="class-card-media"><img src="assets/29er/slide1.webp" alt="Drei 29er der Junioren am Wind auf dem Gardasee" loading="lazy" width="1200" height="800" decoding="async"></div>
+                    <div class="class-card-body">
+                        <span class="class-card-meta">14–18 Jahre · 2 Personen</span>
+                        <h3>29er</h3>
+                        <p>Schnell, athletisch, modern: der Skiff mit Trapez und Gennaker.</p>
                     </div>
-                    <div class="item">
-                        <img src="assets/optimist/slide1.jpg" alt="optimist"/>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a class="class-card" href="boats.html#yacht">
+                    <div class="class-card-media"><img src="assets/yacht/slide1.webp" alt="Fünf Junioren sitzen fröhlich auf der Kante einer Yacht" loading="lazy" width="1200" height="800" decoding="async"></div>
+                    <div class="class-card-body">
+                        <span class="class-card-meta">14–20 Jahre · 3–6 Personen</span>
+                        <h3>Yacht</h3>
+                        <p>Gemeinsam auf der Yacht: Teamwork, Manöver und Regatten.</p>
                     </div>
-                    <div class="item">
-                        <img src="assets/yacht/slide2.jpg" alt="yacht"/>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a class="class-card" href="boats.html#j70">
+                    <div class="class-card-media"><img src="assets/j70/slide1.webp" alt="J/70 mit rotem Gennaker" loading="lazy" width="1200" height="800" decoding="async"></div>
+                    <div class="class-card-body">
+                        <span class="class-card-meta">Club-Angebot · ab 14 Jahren · 4–5 Personen</span>
+                        <h3>J/70</h3>
+                        <p>Kielboot fürs Team, auf dem auch die Swiss Sailing League segelt. Nicht Teil des gemeinsamen Programms: Jeder Club organisiert das Training selbst.</p>
                     </div>
-                    <div class="item">
-                        <img src="assets/29er/slide2.jpg" alt="29er"/>
+                </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-about">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Drei Clubs, ein Angebot</h2>
+                    <p>Die drei Stadtzürcher Segelclubs SCE, ZSC und ZYC engagieren sich seit Jahrzehnten, um Kindern und Jugendlichen den Einstieg in den Segelsport zu ermöglichen.
+                        Die Junioren können an allen Trainingsangeboten der drei Clubs teilnehmen. Dabei spielt es keine Rolle, in welchem Club sie Mitglied sind.</p>
+                    <p>Die Ausbildung erfolgt mit bestens ausgebildeten Trainern, die mehrheitlich aus dem eigenen Nachwuchs stammen.
+                        Entsprechend ihren Fähigkeiten werden die Junioren an den Segelsport herangeführt und auch an nationale wie internationale Regatten begleitet.</p>
+                    <div class="club-logos">
+                        <img src="assets/sce.png" alt="Segel-Club Enge" height="40">
+                        <img src="assets/zsc.png" alt="Zürcher Segel Club" height="40">
+                        <img src="assets/zyc.jpg" alt="Zürcher Yacht Club" height="40">
                     </div>
-                    <div class="item">
-                        <img src="assets/420/slide3.jpg" alt="420"/>
-                    </div>
-                    <div class="item">
-                        <img src="assets/laser/slide2.jpg" alt="laser"/>
-                    </div>
-                    <div class="item">
-                        <img src="assets/optimist/slide3.jpg" alt="optimist"/>
-                    </div>
-                    <div class="item">
-                        <img src="assets/yacht/slide1.jpg" alt="yacht"/>
-                    </div>
+                    <a class="btn btn-primary mt-3 btn-auto" href="clubs.html">Clubs kennenlernen</a>
                 </div>
-                <a class="left carousel-control" href="#carousel-home" data-slide="prev">
-                    <span class="glyphicon glyphicon-chevron-left"></span>
-                </a>
-                <a class="right carousel-control" href="#carousel-home" data-slide="next">
-                    <span class="glyphicon glyphicon-chevron-right"></span>
-                </a>
+                <div class="col-lg-6">
+                    <img class="about-img" src="assets/laser/slide5.webp" alt="Trainerin im Motorboot bespricht sich mit einer ILCA-Seglerin" loading="lazy" width="1200" height="800" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-cta">
+        <div class="container text-center">
+            <h2>Bereit für die neue Saison?</h2>
+            <p>Die Anmeldung ist für alle drei Clubs gleich.</p>
+            <a class="btn btn-accent btn-lg btn-auto" href="subscription.html">Jetzt anmelden</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <p class="footer-brand">Juniorensegeln Zürich</p>
+                <p>Ein gemeinsames Angebot von Segel-Club Enge, Zürcher Segel Club und Zürcher Yacht Club.</p>
+            </div>
+            <div class="col-6 col-md-3">
+                <p class="footer-title">Infos</p>
+                <ul class="list-unstyled">
+                    <li><a href="boats.html">Bootsklassen</a></li>
+                    <li><a href="clubs.html">Clubs</a></li>
+                    <li><a href="subscription.html">Anmeldung</a></li>
+                    <li><a href="faq.html">Fragen &amp; Antworten</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-4">
+                <p class="footer-title">Rechtliches</p>
+                <ul class="list-unstyled">
+                    <li><a href="impressum.html">Impressum</a></li>
+                    <li><a href="datenschutz.html">Datenschutz</a></li>
+                </ul>
             </div>
         </div>
     </div>
-</div>
+</footer>
 
-<script src="js/jquery-1.10.2.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/webmcp.js?v=2026-12-13a"></script>
 </body>
 </html>
